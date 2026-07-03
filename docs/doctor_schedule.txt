@@ -1,0 +1,30 @@
+DOCTOR SCHEDULES
+
+1. Dr. Ayesha Khan - General Physician
+- Days: Monday, Wednesday, Friday
+- Timings: 10:00 AM - 2:00 PM
+- Room: 101
+
+2. Dr. Bilal Ahmed - Cardiologist
+- Days: Tuesday, Thursday
+- Timings: 3:00 PM - 7:00 PM
+- Room: 205
+
+3. Dr. Sana Malik - Dermatologist
+- Days: Monday, Tuesday, Thursday, Saturday
+- Timings: 11:00 AM - 3:00 PM
+- Room: 108
+
+4. Dr. Hamza Sheikh - ENT Specialist
+- Days: Wednesday, Friday, Saturday
+- Timings: 4:00 PM - 8:00 PM
+- Room: 210
+
+5. Dr. Farah Iqbal - Pediatrician
+- Days: Monday to Saturday
+- Timings: 9:00 AM - 1:00 PM
+- Room: 103
+
+Notes:
+- Doctor schedules may change during public holidays. Patients are advised to confirm with the front desk before visiting on a holiday.
+- Emergency Department doctors are available 24/7 and are not listed above, since emergency cases do not require an appointment.

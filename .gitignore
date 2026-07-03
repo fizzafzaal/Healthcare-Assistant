@@ -1,0 +1,16 @@
+# Never upload your secret API key
+.env
+
+# Virtual environment folder (too big, not needed on GitHub)
+venv/
+
+# The local vector database (auto-generated, don't need to upload it)
+chroma_db/
+
+# Python cache files
+__pycache__/
+*.pyc
+
+# OS junk files
+.DS_Store
+Thumbs.db
